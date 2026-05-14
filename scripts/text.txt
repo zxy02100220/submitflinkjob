@@ -1,0 +1,4 @@
+curl -X POST http://172.17.6.247:3000/api/exec   -H "Content-Type: application/json"   -d '{
+    "scriptName": "submit-flink-job.sh",
+    "dataModelIds": "43c4fc709b2648518ce80c7dff52e81a"
+  }'

@@ -1,0 +1,15 @@
+server:
+  port: ${PORT:3000}
+
+script:
+  script-dir: ${SCRIPT_DIR:./scripts}
+  timeout: ${TIMEOUT:300000}
+  default-params:
+    ys: "1"
+    ytm: "1024m"
+    yjm: "512m"
+    yqu: "root.default"
+
+logging:
+  config: classpath:logback-spring.xml
+  file.path: ${LOG_PATH:./logs}
